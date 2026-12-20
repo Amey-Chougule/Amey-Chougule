@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="396" viewBox="0 0 800 396">
+<style>
+ .c{font:500 14px Consolas,'Courier New',monospace;fill:#e6edf3;white-space:pre}
+ .n{font:500 12px Consolas,monospace;fill:#484f58}
+</style>
+<defs><linearGradient id="hd" x1="0" x2="1"><stop offset="0" stop-color="#161b22"/><stop offset="1" stop-color="#0d1117"/></linearGradient></defs>
+<rect width="800" height="396" rx="12" fill="#0d1117" stroke="#30363d"/>
+<rect width="800" height="34" rx="12" fill="url(#hd)"/><rect y="22" width="800" height="12" fill="#0d1117"/>
+<circle cx="20" cy="17" r="6" fill="#ff5f57"/><circle cx="40" cy="17" r="6" fill="#febc2e"/><circle cx="60" cy="17" r="6" fill="#28c840"/>
+<text x="400.0" y="22" text-anchor="middle" style="font:600 12px 'Segoe UI',Arial,sans-serif;fill:#8b949e">amey_chougule.c — firmware</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0000;0.0243;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="40" y="58" class="c"><tspan fill="#ff7b72">#include</tspan> <tspan fill="#a5d6ff">&lt;amey.h&gt;</tspan></text></g>
+<text x="14" y="58" class="n"> 1</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0437;0.0680;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="40" y="80" class="c"></text></g>
+<text x="14" y="80" class="n"> 2</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.0874;0.1117;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="40" y="102" class="c"><tspan fill="#ff7b72">const</tspan> <tspan fill="#ffa657">engineer_t</tspan> <tspan fill="#d2a8ff">amey</tspan> = {</text></g>
+<text x="14" y="102" class="n"> 3</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1311;0.1553;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="68" y="124" class="c"><tspan fill="#79c0ff">.role</tspan>      = <tspan fill="#a5d6ff">"Associate Software Engineer"</tspan>,</text></g>
+<text x="14" y="124" class="n"> 4</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.1748;0.1990;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="68" y="146" class="c"><tspan fill="#79c0ff">.domain</tspan>    = <tspan fill="#a5d6ff">"Electronics · Firmware · Automotive"</tspan>,</text></g>
+<text x="14" y="146" class="n"> 5</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2184;0.2427;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="68" y="168" class="c"><tspan fill="#79c0ff">.company</tspan>   = <tspan fill="#a5d6ff">"IAST Software Solutions · R&amp;D Innovations"</tspan>,</text></g>
+<text x="14" y="168" class="n"> 6</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.2621;0.2864;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="68" y="190" class="c"><tspan fill="#79c0ff">.boards</tspan>    = { ESP32, STM32, JETSON_ORIN, TI_TDA4VM, RPI },</text></g>
+<text x="14" y="190" class="n"> 7</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3058;0.3301;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="68" y="212" class="c"><tspan fill="#79c0ff">.buses</tspan>     = { CAN, UART, SPI, I2C, LIN, BLE, UWB },</text></g>
+<text x="14" y="212" class="n"> 8</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3495;0.3738;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="68" y="234" class="c"><tspan fill="#79c0ff">.builds</tspan>    = { SDV, KEYFOB, DRONE, RADAR_DMS, OHE_HMI, SMART_BMS },</text></g>
+<text x="14" y="234" class="n"> 9</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.3932;0.4175;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="68" y="256" class="c"><tspan fill="#79c0ff">.security</tspan>  = { AES_CMAC, ECDSA_P256, SECURE_ELEMENT },</text></g>
+<text x="14" y="256" class="n">10</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4369;0.4612;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="68" y="278" class="c"><tspan fill="#79c0ff">.motto</tspan>     = <tspan fill="#a5d6ff">"Build. Debug. Learn. Repeat."</tspan></text></g>
+<text x="14" y="278" class="n">11</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.4806;0.5049;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="40" y="300" class="c">};</text></g>
+<text x="14" y="300" class="n">12</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5243;0.5485;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="40" y="322" class="c"></text></g>
+<text x="14" y="322" class="n">13</text>
+<g opacity="0"><animate attributeName="opacity" values="0;0;1;1;0" keyTimes="0;0.5680;0.5922;0.97;1" dur="10.3s" repeatCount="indefinite"/><text x="40" y="344" class="c"><tspan fill="#ff7b72">void</tspan> <tspan fill="#d2a8ff">loop</tspan>() { <tspan fill="#d2a8ff">build</tspan>(); <tspan fill="#d2a8ff">debug</tspan>(); <tspan fill="#d2a8ff">learn</tspan>(); }  <tspan fill="#8b949e">// forever</tspan></text></g>
+<text x="14" y="344" class="n">14</text>
+<rect x="40" y="360" width="9" height="16" fill="#00e5ff">
+ <animate attributeName="opacity" values="1;0;1" dur="1s" repeatCount="indefinite"/></rect>
+</svg>
