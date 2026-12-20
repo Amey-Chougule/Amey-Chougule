@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="250" viewBox="0 0 1200 250">
+<defs>
+ <filter id="gl" filterUnits="userSpaceOnUse" x="0" y="0" width="1200" height="250"><feGaussianBlur stdDeviation="3" result="b"/>
+  <feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+ <pattern id="g" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#11263a" stroke-width="0.6"/></pattern>
+ <linearGradient id="tr" x1="0" x2="1"><stop offset="0" stop-color="#7cff6b"/><stop offset=".5" stop-color="#00e5ff"/><stop offset="1" stop-color="#7cff6b"/></linearGradient>
+</defs>
+<style>
+ .y{font:800 13px Consolas,monospace}
+ .a{font:700 13px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#e6edf3}
+ .b{font:500 11.5px 'Segoe UI',Ubuntu,Arial,sans-serif;fill:#8b949e}
+</style>
+<rect width="1200" height="250" rx="14" fill="#070d16"/>
+<rect width="1200" height="250" rx="14" fill="url(#g)"/>
+<rect x=".5" y=".5" width="1199" height="249" rx="14" fill="none" stroke="#1d3a55"/>
+<path d="M125 125 H1075" stroke="#16344d" stroke-width="6" stroke-linecap="round"/>
+<path d="M125 125 H1075" stroke="url(#tr)" stroke-width="2" opacity=".35"/>
+<path d="M125 125 H1075" stroke="#00e5ff" stroke-width="4" stroke-linecap="round" stroke-dasharray="40 1010" filter="url(#gl)">
+ <animate attributeName="stroke-dashoffset" from="40" to="-950" dur="7.0s" repeatCount="indefinite"/></path>
+
+<line x1="125" y1="125" x2="125" y2="91" stroke="#7cff6b" stroke-width="2" opacity=".6"/>
+<circle cx="125" cy="91" r="3" fill="#7cff6b"/>
+<circle cx="125" cy="125" r="11" fill="#070d16" stroke="#d4af37" stroke-width="3"/>
+<circle cx="125" cy="125" r="5" fill="#7cff6b" filter="url(#gl)" opacity=".35"><animate attributeName="opacity" values=".35;.35;1;.35" keyTimes="0;0.000;0.060;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;9;5" keyTimes="0;0.000;0.060;1" dur="7.0s" repeatCount="indefinite"/></circle>
+<text x="125" y="49" text-anchor="middle" class="y" fill="#7cff6b">2019</text>
+<text x="125" y="68" text-anchor="middle" class="a">Junior Electronics Engineer</text>
+<text x="125" y="85" text-anchor="middle" class="b">Spacetech Service Network</text>
+<line x1="283" y1="125" x2="283" y2="159" stroke="#00e5ff" stroke-width="2" opacity=".6"/>
+<circle cx="283" cy="159" r="3" fill="#00e5ff"/>
+<circle cx="283" cy="125" r="11" fill="#070d16" stroke="#d4af37" stroke-width="3"/>
+<circle cx="283" cy="125" r="5" fill="#00e5ff" filter="url(#gl)" opacity=".35"><animate attributeName="opacity" values=".35;.35;1;.35" keyTimes="0;0.166;0.227;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;9;5" keyTimes="0;0.166;0.227;1" dur="7.0s" repeatCount="indefinite"/></circle>
+<text x="283" y="181" text-anchor="middle" class="y" fill="#00e5ff">2022</text>
+<text x="283" y="200" text-anchor="middle" class="a">Diploma · ECE (84.4%)</text>
+<text x="283" y="217" text-anchor="middle" class="b">MLB Polytechnic, Belgaum</text>
+<line x1="442" y1="125" x2="442" y2="91" stroke="#ffd166" stroke-width="2" opacity=".6"/>
+<circle cx="442" cy="91" r="3" fill="#ffd166"/>
+<circle cx="442" cy="125" r="11" fill="#070d16" stroke="#d4af37" stroke-width="3"/>
+<circle cx="442" cy="125" r="5" fill="#ffd166" filter="url(#gl)" opacity=".35"><animate attributeName="opacity" values=".35;.35;1;.35" keyTimes="0;0.332;0.393;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;9;5" keyTimes="0;0.332;0.393;1" dur="7.0s" repeatCount="indefinite"/></circle>
+<text x="442" y="49" text-anchor="middle" class="y" fill="#ffd166">2024</text>
+<text x="442" y="68" text-anchor="middle" class="a">Secretary · IEEE MTT-S/APS</text>
+<text x="442" y="85" text-anchor="middle" class="b">Media Lead · KLE CTIE</text>
+<line x1="600" y1="125" x2="600" y2="159" stroke="#ff6b9a" stroke-width="2" opacity=".6"/>
+<circle cx="600" cy="159" r="3" fill="#ff6b9a"/>
+<circle cx="600" cy="125" r="11" fill="#070d16" stroke="#d4af37" stroke-width="3"/>
+<circle cx="600" cy="125" r="5" fill="#ff6b9a" filter="url(#gl)" opacity=".35"><animate attributeName="opacity" values=".35;.35;1;.35" keyTimes="0;0.499;0.560;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;9;5" keyTimes="0;0.499;0.560;1" dur="7.0s" repeatCount="indefinite"/></circle>
+<text x="600" y="181" text-anchor="middle" class="y" fill="#ff6b9a">JAN 2025</text>
+<text x="600" y="200" text-anchor="middle" class="a">Technical Lead (Freelance)</text>
+<text x="600" y="217" text-anchor="middle" class="b">Advanced Idea Analytics</text>
+<line x1="758" y1="125" x2="758" y2="91" stroke="#a78bfa" stroke-width="2" opacity=".6"/>
+<circle cx="758" cy="91" r="3" fill="#a78bfa"/>
+<circle cx="758" cy="125" r="11" fill="#070d16" stroke="#d4af37" stroke-width="3"/>
+<circle cx="758" cy="125" r="5" fill="#a78bfa" filter="url(#gl)" opacity=".35"><animate attributeName="opacity" values=".35;.35;1;.35" keyTimes="0;0.666;0.727;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;9;5" keyTimes="0;0.666;0.727;1" dur="7.0s" repeatCount="indefinite"/></circle>
+<text x="758" y="49" text-anchor="middle" class="y" fill="#a78bfa">MAR 2025</text>
+<text x="758" y="68" text-anchor="middle" class="a">Intern · R&amp;D</text>
+<text x="758" y="85" text-anchor="middle" class="b">IAST Software Solutions</text>
+<line x1="917" y1="125" x2="917" y2="159" stroke="#00e5ff" stroke-width="2" opacity=".6"/>
+<circle cx="917" cy="159" r="3" fill="#00e5ff"/>
+<circle cx="917" cy="125" r="11" fill="#070d16" stroke="#d4af37" stroke-width="3"/>
+<circle cx="917" cy="125" r="5" fill="#00e5ff" filter="url(#gl)" opacity=".35"><animate attributeName="opacity" values=".35;.35;1;.35" keyTimes="0;0.832;0.893;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;9;5" keyTimes="0;0.832;0.893;1" dur="7.0s" repeatCount="indefinite"/></circle>
+<text x="917" y="181" text-anchor="middle" class="y" fill="#00e5ff">JUL 2025</text>
+<text x="917" y="200" text-anchor="middle" class="a">Associate Software Engineer</text>
+<text x="917" y="217" text-anchor="middle" class="b">IAST · R&amp;D Innovations</text>
+<line x1="1075" y1="125" x2="1075" y2="91" stroke="#7cff6b" stroke-width="2" opacity=".6"/>
+<circle cx="1075" cy="91" r="3" fill="#7cff6b"/>
+<circle cx="1075" cy="125" r="11" fill="#070d16" stroke="#d4af37" stroke-width="3"/>
+<circle cx="1075" cy="125" r="5" fill="#7cff6b" filter="url(#gl)" opacity=".35"><animate attributeName="opacity" values=".35;.35;1;.35" keyTimes="0;0.999;1.000;1" dur="7.0s" repeatCount="indefinite"/><animate attributeName="r" values="5;5;9;5" keyTimes="0;0.999;1.000;1" dur="7.0s" repeatCount="indefinite"/></circle>
+<text x="1075" y="49" text-anchor="middle" class="y" fill="#7cff6b">AUG 2025</text>
+<text x="1075" y="68" text-anchor="middle" class="a">B.E. · 9.06 CGPA (FCD)</text>
+<text x="1075" y="85" text-anchor="middle" class="b">KLE Technological University</text>
+<text x="1182" y="238" text-anchor="end" style="font:600 10px Consolas,monospace;fill:#3b5670">career_bus @ 1 node/yr</text>
+</svg>
